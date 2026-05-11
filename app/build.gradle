@@ -5,12 +5,19 @@ plugins {
     id 'com.google.firebase.crashlytics'
 }
 
+def dockerCompileSdk = (findProperty('android.compileSdk') ?: '35') as Integer
+def dockerTargetSdk = (findProperty('android.targetSdk') ?: dockerCompileSdk.toString()) as Integer
+def dockerBuildToolsVersion = findProperty('android.buildToolsVersion')
+
 android {
-    compileSdk 35
+    compileSdk dockerCompileSdk
+    if (dockerBuildToolsVersion) {
+        buildToolsVersion dockerBuildToolsVersion
+    }
     defaultConfig {
         applicationId 'org.traccar.client'
         minSdkVersion 21
-        targetSdkVersion 35
+        targetSdkVersion dockerTargetSdk
         versionCode 90
         versionName '7.9'
         multiDexEnabled true

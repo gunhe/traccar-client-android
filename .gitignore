@@ -5,3 +5,16 @@ local.properties
 build/
 .DS_Store
 google-services.json
+depend/build-tools_r34-linux.zip
+depend/build-tools_r35_linux.zip
+depend/commandlinetools-linux-10406996_latest.zip
+depend/gradle-8.11.1-bin.zip
+depend/gradle-8.14.3-bin.zip
+depend/jdk-17.0.12_linux-x64_bin.tar.gz
+depend/node-v22.14.0-linux-x64.tar.xz
+depend/node-v22.22.2-linux-x64.tar.xz
+depend/platform-34-ext7_r03.zip
+depend/platform-35_r02.zip
+depend/platform-tools_r35.0.0-linux.zip
+depend/platform-tools_r36.0.0-linux.zip
+.codex
